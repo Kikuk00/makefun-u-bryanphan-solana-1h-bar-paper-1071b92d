@@ -68,6 +68,8 @@ const CFG = {
   washoutDrop: -0.04,
   washoutSpan: 24,
   basketCount: 4,
+  // 4 x 22% = 88% invested; the 25% per-name cap leaves drift room so a
+  // name that jumps between decision and next-open fill is not rejected.
   basketWeight: 0.22,
   bounceSpan: 12,
   bounceExit: 0.02,
