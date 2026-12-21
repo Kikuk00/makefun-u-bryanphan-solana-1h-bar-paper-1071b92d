@@ -15,9 +15,10 @@ https://make.fun — entry for
 
 Two gears, nothing in between:
 
-- **Resting gear** (the default): the two most downside-stretched symbols
-  (36-bar log return scaled by their own volatility) at 0.5% of equity
-  each, refreshed every 12 bars. A probe up 2% is banked, one down 3% is
+- **Resting gear** (the default): two scout positions in the most
+  downside-strained symbols (36-bar log return scaled by their own
+  volatility) at 0.5% of equity each, refreshed every 12 bars. A scout
+  up 2% is banked, one down 3% is
   cut. A forced one-for-one swap manufactures fills if a flat tape would
   otherwise trade nothing, keeping the count above the 8-trade guardrail.
 - **Harvest gear**: when the equal-weight market is down more than 4% over
